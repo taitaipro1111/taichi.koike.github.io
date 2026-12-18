@@ -220,6 +220,16 @@ a.pub-t:hover{color:var(--accent)}
 .cv-item-sub{color:var(--muted);font-size:.75rem;text-align:right;flex-shrink:0;font-family:var(--mono)}
 .cv-item-inst{font-size:.76rem;color:var(--muted);display:block;font-weight:400}
 .star{color:var(--gold);margin-right:.3rem}
+.news-list{border-top:1px solid var(--border2)}
+.news-item{
+  display:grid;grid-template-columns:3.6rem 2.2rem 1fr;align-items:baseline;
+  gap:1.1rem;padding:.72rem 0;
+  border-bottom:1px solid var(--border2);font-size:.86rem;
+}
+.news-y{font-family:var(--mono);font-size:.8rem;color:var(--accent);letter-spacing:.05em}
+.news-m{font-family:var(--mono);font-size:.74rem;color:var(--muted)}
+.news-t{color:var(--text)}
+.news-t .jp{font-size:.78rem;color:var(--muted)}
 
 /* grants */
 .grant-list{display:flex;flex-direction:column;gap:.7rem}
@@ -289,9 +299,12 @@ footer{
   .cv-item-sub{font-size:.7rem}
 }
 @media(max-width:520px){
-  .nav-brand img{height:30px}
-  .nav-links{gap:.85rem}
-  .nav-links a{font-size:.63rem;letter-spacing:.07em}
+  .nav-brand img{height:28px}
+  .nav-links{gap:.6rem}
+  .nav-links a{font-size:.55rem;letter-spacing:.04em}
+}
+@media(max-width:560px){
+  .news-item{grid-template-columns:3rem 1.9rem 1fr;gap:.6rem;font-size:.82rem}
 }
 </style>
 </head>
@@ -301,6 +314,7 @@ footer{
   <span class="nav-brand"><img src="images/main_group_elements.png" alt="Main group elements: B, C, N, Si, P"></span>
   <ul class="nav-links">
     <li><a href="#cv">CV</a></li>
+    <li><a href="#news">News</a></li>
     <li><a href="#publications">Publications</a></li>
     <li><a href="#teaching">Teaching</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -321,7 +335,7 @@ footer{
           Graduate School of Engineering, The University of Tokyo
         </p>
         <div class="hero-badges">
-          <span class="badge badge-teal">Molecular organic / inorganic chemistry and functional materials</span>
+          <span class="badge badge-teal">Reaction and material development based on molecular organic / inorganic chemistry</span>
         </div>
       </div>
       <div class="hero-cta">
@@ -471,6 +485,32 @@ footer{
   </div>
 </section>
 
+
+<div class="divider"></div>
+
+<!-- NEWS -->
+<section id="news">
+  <div class="sec-max">
+    <p class="label reveal">News</p>
+    <h2 class="reveal">Recent <em>news</em></h2>
+
+    <div class="news-list reveal">
+      <div class="news-item">
+        <span class="news-y">2026</span><span class="news-m">09</span>
+        <span class="news-t">Selected as a JST PRESTO Researcher <span class="jp">（JST さきがけ 採択）</span></span>
+      </div>
+      <div class="news-item">
+        <span class="news-y">2026</span><span class="news-m">09</span>
+        <span class="news-t">Akito Sawa received a Poster Award at the 36th Symposium on Physical Organic Chemistry <span class="jp">（第36回基礎有機化学討論会）</span></span>
+      </div>
+      <div class="news-item">
+        <span class="news-y">2025</span><span class="news-m">09</span>
+        <span class="news-t">Selected as a JST ACT-X Researcher <span class="jp">（JST ACT-X 採択）</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <div class="divider"></div>
 
 <!-- PUBLICATIONS -->
@@ -482,14 +522,26 @@ footer{
     <div class="reveal">
 
       <div class="pub">
-        <a class="pub-toc" href="https://doi.org/10.26434/chemrxiv.15008875/v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+        <a class="pub-toc" href="https://doi.org/10.26434/chemrxiv.15014189/v1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+          <img src="images/toc-bac-nitrile-push-pull-2026.png" alt="" loading="lazy"
+               onerror="this.parentNode.classList.add('pub-toc-empty')">
+        </a>
+        <div>
+          <a class="pub-t" href="https://doi.org/10.26434/chemrxiv.15014189/v1" target="_blank" rel="noopener">Repurposing a Stable Diaminocyclopropenylidene as a Ring-Strained C<sub>3</sub> Synthon for Organonitrile-Derived Push&ndash;Pull &pi;-Systems</a>
+          <div class="pub-au"><strong>T. Koike</strong>, K. Ito, H. Shimazaki, S. Ishida, K. Itami, H. Masai, T. Iwamoto</div>
+          <div class="pub-j">ChemRxiv 2026, preprint</div>
+        </div>
+      </div>
+
+      <div class="pub">
+        <a class="pub-toc" href="https://doi.org/10.1021/acsappcat.6c00182" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
           <img src="images/toc-skeletal-editing-perspective-2026.png" alt="" loading="lazy"
                onerror="this.parentNode.classList.add('pub-toc-empty')">
         </a>
         <div>
-          <a class="pub-t" href="https://doi.org/10.26434/chemrxiv.15008875/v1" target="_blank" rel="noopener">Toward Property-Directed Catalytic Skeletal Editing of Functional Organic Materials</a>
+          <a class="pub-t" href="https://doi.org/10.1021/acsappcat.6c00182" target="_blank" rel="noopener">Toward Property-Directed Catalytic Skeletal Editing of Functional Organic Materials</a>
           <div class="pub-au"><strong>T. Koike*</strong>, S. Pradhan, K. Itami*</div>
-          <div class="pub-j">ACS Appl. Catal. 2026, accepted &nbsp;·&nbsp; preprint on ChemRxiv</div>
+          <div class="pub-j">ACS Appl. Catal. 2026, ASAP</div>
         </div>
       </div>
 
